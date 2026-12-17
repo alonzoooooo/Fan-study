@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Fan Study · Loving the Player, Judging the Person</title>
+<meta name="description" content="A KINE 3324 research project by Alonzo Edwards, Hayden and Eli on how sports fans reconcile admiration for a favorite athlete with that athlete's off-field controversies.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1512);--ink:light-dark(#18201c,#ecefe9);--mute:light-dark(#5b645f,#a3ada6);--rule:light-dark(#18201c,#ecefe9);--hair:light-dark(#d5dbd7,#2f3a34);--green:light-dark(#154734,#4d9a76);--deep:#154734;--gold:light-dark(#b8860b,#e0b54a);--hi:light-dark(#f6d27a,#8a6a17);--zone:light-dark(#f1f4f2,#151d19)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1;margin:0 0 .35em}
+h2{font-size:clamp(36px,5vw,54px)}h3{font-size:26px;font-weight:700}
+p{margin:0 0 1em}
+.lab{font:700 13px/1.3 "Libre Franklin",sans-serif;color:var(--green)}
+.cap{font:500 14px/1.45 "Libre Franklin",sans-serif;color:var(--mute)}
+mark{background:linear-gradient(transparent 45%,var(--hi) 45%,var(--hi) 90%,transparent 90%);color:inherit;padding:0 2px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.sec{border-top:5px solid var(--green);padding-top:10px}
+.sec>.lab{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;border-bottom:1px solid var(--hair);padding-bottom:8px;margin-bottom:22px}
+.sec>.lab span+span{color:var(--mute);font-weight:500}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.mast{background:var(--deep);color:#fff;padding-top:16px;padding-bottom:18px}
+.dateline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;font:600 13px "Libre Franklin",sans-serif;color:#cfe0d6;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:8px}
+.mast .name{font:italic 800 clamp(52px,10vw,120px)/.9 "Barlow Condensed",sans-serif;margin:14px 0 6px;color:#fff}
+.mast .sub{font-size:15px;color:#dbe8e0;border-top:3px solid #e0b54a;padding-top:10px;max-width:70ch}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--hair)}
+nav .scroll{display:flex;gap:2px;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);scrollbar-width:none}
+nav a{color:var(--ink);text-decoration:none;padding:13px 10px;font:600 14px "Libre Franklin",sans-serif;white-space:nowrap;border-bottom:3px solid transparent}
+nav a:hover{border-bottom-color:var(--gold)}
+</style>
+<header class="mast band"><div class="wrap">
+<div class="dateline"><span>Sports &amp; Society</span><span>December 2026</span><span>KINE 3324 · Cal Poly San Luis Obispo</span></div>
+<div class="name">The Fan Study</div>
+<p class="sub">Three interviews, one question: how do you keep cheering for someone you can't fully defend?</p>
+</div></header>
+<nav aria-label="Sections"><div class="scroll">
+<a href="#profiles">Profiles</a><a href="#boxscore">Box score</a><a href="#scouting">Scouting report</a><a href="#order">Timing</a><a href="#line">The line</a><a href="#clips">Clippings</a><a href="#poll">Reader poll</a><a href="#unsaid">Editor's note</a><a href="#methods">Methods</a><a href="#team">Team</a>
+</div></nav>
+
+<style>
+.lead{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);padding-top:28px}
+.lead h1{font-size:clamp(48px,7.2vw,90px)}
+.deck{font-size:21px;line-height:1.4;font-style:italic;margin-bottom:14px}
+.byl{border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:9px 0;margin-bottom:16px;font-size:15px}
+.byl b{color:var(--green)}
+.body2{columns:2 240px;column-gap:28px;column-rule:1px solid var(--hair)}
+.body2 p:first-child::first-letter{font:800 78px/.8 "Barlow Condensed",sans-serif;float:left;padding:6px 8px 0 0;color:var(--green)}
+.fig{border:1px solid var(--hair);border-top:5px solid var(--green);padding:12px;background:var(--zone);margin:0}
+.fig svg{width:100%;height:auto;display:block}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.tabs button{background:var(--bg);border:1px solid var(--hair);padding:9px 14px;min-height:44px;font:600 15px "Libre Franklin",sans-serif}
+.tabs button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+#beam,#lp,#rp{transition:transform .9s cubic-bezier(.3,1.4,.5,1)}
+#cap{margin:8px 0 0;min-height:3em}
+@media(max-width:860px){.lead{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<section class="band" style="padding-top:0"><div class="wrap lead">
+<div>
+<p class="lab">Lead story</p>
+<h1>Loving the player, judging the person</h1>
+<p class="deck">All three fans we interviewed still call the accused athlete their favorite. How they get there says as much about media and loyalty as about the facts of each case.</p>
+<p class="byl">By <b>Alonzo Edwards</b>, <b>Hayden</b> and <b>Eli</b> · Professor Dupont</p>
+<div class="body2">
+<p>We interviewed three fans whose favorite athletes, Stefon Diggs, Kobe Bryant and Ben Roethlisberger, faced widely reported allegations made by women. Every one of them <mark>separated the athlete from the person</mark>, a move researchers call moral decoupling.</p>
+<p>That split came easier for three reasons: they knew the athlete only through the media, their fandom grew out of a team, a city or a father, and the allegations reached them on social media after they were already fans. Two also weighed whether the allegations were ever proven. The third doubted the split is possible at all.</p>
+</div>
+</div>
+<figure class="fig">
+<div class="tabs" role="group" aria-label="Choose a fan"><button data-f="all" aria-pressed="true">All three</button><button data-f="A" aria-pressed="false">Fan A</button><button data-f="B" aria-pressed="false">Fan B</button><button data-f="C" aria-pressed="false">Fan C</button></div>
+<svg viewBox="0 0 400 300" role="img" aria-label="Drawing of a balance scale weighing the player against the person, tipped toward the player">
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0 V6" stroke="var(--green)" stroke-width="1.3"/></pattern></defs>
+<path d="M150 286 Q200 250 250 286Z" fill="url(#hatch)" stroke="var(--ink)" stroke-width="2.5"/>
+<path d="M120 288 H280" stroke="var(--ink)" stroke-width="3"/>
+<rect x="195" y="66" width="10" height="196" fill="var(--bg)" stroke="var(--ink)" stroke-width="2.5"/>
+<g id="beam" style="transform-origin:200px 70px"><rect x="56" y="64" width="288" height="10" fill="var(--gold)" stroke="var(--ink)" stroke-width="2.5"/></g>
+<circle cx="200" cy="69" r="10" fill="var(--ink)"/>
+<g id="lp" style="transform:translate(60px,70px)">
+<path d="M0 0 L-46 92 M0 0 L46 92" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M-56 92 Q0 130 56 92Z" fill="url(#hatch)" stroke="var(--ink)" stroke-width="2.5"/>
+<ellipse cx="0" cy="72" rx="26" ry="15" fill="var(--bg)" stroke="var(--ink)" stroke-width="2.5"/>
+<path d="M-11 72 H11 M-6 68 V76 M0 68 V76 M6 68 V76" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="0" y="150" text-anchor="middle" fill="var(--ink)" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="22">The player</text>
+</g>
+<g id="rp" style="transform:translate(340px,70px)">
+<path d="M0 0 L-46 92 M0 0 L46 92" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M-56 92 Q0 130 56 92Z" fill="url(#hatch)" stroke="var(--ink)" stroke-width="2.5"/>
+<circle cx="0" cy="58" r="11" fill="var(--bg)" stroke="var(--ink)" stroke-width="2.5"/><path d="M-20 90 Q-20 71 0 71 Q20 71 20 90Z" fill="var(--bg)" stroke="var(--ink)" stroke-width="2.5"/>
+<text x="0" y="150" text-anchor="middle" fill="var(--ink)" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="22">The person</text>
+</g>
+</svg>
+<figcaption class="cap" id="cap" aria-live="polite"></figcaption>
+</figure>
+</div></section>
+
+<style>
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.cols3>*{padding:0 clamp(14px,2vw,24px);border-left:1px solid var(--hair)}
+.cols3>*:first-child{padding-left:0;border-left:0}.cols3>*:last-child{padding-right:0}
+.prof .hd{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.prof svg{width:64px;height:64px;flex:none}
+.prof h3{font-size:32px;font-weight:800;margin:0}
+.stat{width:100%;border-collapse:collapse;font-size:15px;line-height:1.4;margin:10px 0 16px}
+.stat th{text-align:left;font-weight:700;padding:7px 10px 7px 0;vertical-align:top;width:34%;border-top:1px solid var(--hair);color:var(--green)}
+.stat td{padding:7px 0;border-top:1px solid var(--hair)}
+.stat tr:first-child th,.stat tr:first-child td{border-top:2px solid var(--rule)}
+.pq{font-size:20px;line-height:1.4;font-style:italic;margin:0 0 12px;padding-left:14px;border-left:4px solid var(--gold)}
+.case{font-size:14px;color:var(--mute);border-top:1px solid var(--hair);padding-top:8px}
+@media(max-width:860px){.cols3{grid-template-columns:minmax(0,1fr)}.cols3>*{padding:18px 0;border-left:0;border-top:1px solid var(--hair)}.cols3>*:first-child{border-top:0;padding-top:0}}
+</style>
+<section id="profiles" class="band"><div class="wrap sec">
+<div class="lab"><span>Player profiles</span><span>Fans anonymized as A, B and C</span></div>
+<div class="cols3" id="profs"></div>
+</div></section>
+
+<style>
+#boxscore{background:var(--zone)}
+.box{width:100%;border-collapse:collapse;font-size:16px;line-height:1.35;min-width:560px}
+.box th,.box td{padding:11px 8px;border-bottom:1px solid var(--hair);vertical-align:top}
+.box thead th{border-bottom:2px solid var(--rule);text-align:center;font-weight:700;font-size:14px}
+.box thead th:first-child{text-align:left}
+.box td.c{text-align:center;font:800 22px "Barlow Condensed",sans-serif;width:56px;color:var(--green)}
+.box td.t{font:800 24px "Barlow Condensed",sans-serif;text-align:center;width:70px}
+.box tr.full td.t{background:var(--deep);color:#fff}
+.box td small{display:block;color:var(--mute);font-style:italic;font-size:15px;margin-top:2px}
+.box tbody tr:last-child td{border-bottom:2px solid var(--rule)}
+</style>
+<section id="boxscore" class="band"><div class="wrap sec">
+<div class="lab"><span>Box score</span><span>Source: Table 1 of the paper</span></div>
+<h2>Four themes went three for three</h2>
+<p style="max-width:66ch">Coding the transcripts produced eight themes. Separating the athlete from the person, a root in team, city or family, learning through social media and an undefined limit came up in every interview.</p>
+<div class="scroll"><table class="box"><thead><tr><th>Theme and example quote</th><th>A</th><th>B</th><th>C</th><th>Total</th></tr></thead><tbody id="rows"></tbody></table></div>
+</div></section>
+
+<style>
+.sr h3{font-size:30px;font-weight:800}
+.sr .who{font-weight:700;font-size:14px;color:var(--green);border-top:2px solid var(--rule);padding-top:8px;margin-top:12px}
+.sr svg{width:100%;max-width:220px;height:auto;display:block;margin-bottom:12px}
+</style>
+<section id="scouting" class="band"><div class="wrap sec">
+<div class="lab"><span>Scouting report</span><span>Bhattacharjee, Berman &amp; Reed 2013 · Lee et al. 2016</span></div>
+<h2>Everyone decoupled. Two leaned on doubt.</h2>
+<div class="cols3 sr" style="margin-top:18px">
+<div><svg viewBox="0 0 220 90" aria-hidden="true"><rect x="4" y="14" width="96" height="62" fill="var(--green)"/><rect x="120" y="14" width="96" height="62" fill="none" stroke="var(--green)" stroke-width="2.5" stroke-dasharray="7 5"/><text x="52" y="52" text-anchor="middle" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="19">On field</text><text x="168" y="52" text-anchor="middle" fill="var(--green)" font-family="Barlow Condensed" font-weight="800" font-size="19">Off field</text></svg>
+<h3>Moral decoupling</h3><p>Admire the skill and file the behavior somewhere else. Nothing gets excused, which makes it the easier move to defend.</p><p class="who">Used by A, B and C</p></div>
+<div><svg viewBox="0 0 220 90" aria-hidden="true"><rect x="4" y="10" width="160" height="70" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M14 46 H132" stroke="var(--hi)" stroke-width="11"/><path d="M20 30 H140 M20 46 H120 M20 62 H100" stroke="var(--ink)" stroke-width="3"/><text x="194" y="68" text-anchor="middle" fill="var(--gold)" font-family="Barlow Condensed" font-weight="800" font-size="64">?</text></svg>
+<h3>Moral rationalization</h3><p>Make the act seem less wrong, often by asking whether it was proven. More attached fans tend to do this more.</p><p class="who">Leaned on by A and B</p></div>
+<div><svg viewBox="0 0 220 90" aria-hidden="true"><path d="M70 8 L96 14 H124 L150 8 L176 30 L160 42 L156 86 H64 L60 42 L44 30Z" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M96 14 Q110 28 124 14" fill="none" stroke="var(--ink)" stroke-width="2.5"/><text x="110" y="73" text-anchor="middle" fill="var(--gold)" font-family="Barlow Condensed" font-weight="800" font-size="36">$</text></svg>
+<h3>Questioning the split</h3><p>Cheering, the jersey and the merchandise are still support. Only one fan doubted a clean separation is possible.</p><p class="who">Raised by C</p></div>
+</div>
+</div></section>
+
+<style>
+.tl{display:grid;gap:30px;margin-top:34px}
+.tl .r{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:center}
+.tl .r>b{font:800 34px "Barlow Condensed",sans-serif;color:var(--green)}
+.track{position:relative;height:30px;border-bottom:3px solid var(--ink)}
+.track span{position:absolute;bottom:6px;left:0;font-style:italic;font-size:15px;color:var(--mute);white-space:nowrap;overflow:hidden;max-width:56%}
+.pin{position:absolute;bottom:-10px;width:18px;height:18px;border-radius:50%;background:var(--gold);border:3px solid var(--ink);transform:translateX(-50%)}
+.pin i{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);font:700 13px "Libre Franklin",sans-serif;white-space:nowrap;font-style:normal}
+.tl small{grid-column:2;margin-top:-18px}
+.big{font:800 clamp(30px,4vw,48px)/1.05 "Barlow Condensed",sans-serif;margin:44px 0 6px;max-width:26ch;color:var(--green)}
+@media(max-width:600px){.track span{display:none}}
+</style>
+<section id="order" class="band"><div class="wrap sec">
+<div class="lab"><span>Timing</span><span>Spans approximate, from the interviews</span></div>
+<h2>The fandom came first. The news came later.</h2>
+<p style="max-width:66ch">All three heard about the allegations on social media. Fans B and C had admired their athlete for years by then, which made the news harder to take in.</p>
+<div class="tl">
+<div class="r"><b>B</b><div class="track"><span>Growing up in LA, Lakers always on TV</span><div class="pin" style="left:66%"><i>Learned ~2016</i></div></div></div>
+<small class="cap">Found out through social media near the end of Kobe's career.</small>
+<div class="r"><b>C</b><div class="track"><span>Childhood Sundays with his dad</span><div class="pin" style="left:72%"><i>Learned in high school</i></div></div></div>
+<small class="cap">Someone brought it up while people argued about him online.</small>
+<div class="r"><b>A</b><div class="track"><span>Following Diggs, then as a Patriots fan</span><div class="pin" style="left:84%"><i>Learned online</i></div></div></div>
+<small class="cap">Timing not specified in the interview.</small>
+</div>
+<p class="big">“If that was the first thing I ever heard about him, I doubt I'd feel the same way about him now.”</p>
+<p class="cap">Fan C, on why the order mattered</p>
+</div></section>
+
+<style>
+#line{background:var(--deep);color:#f1f5f2}
+#line .sec{border-color:#e0b54a}#line .sec>.lab{border-color:rgba(255,255,255,.25);color:#e0b54a}#line .sec>.lab span+span{color:#b9cfc2}
+#line .cols3>*{border-color:rgba(255,255,255,.2)}
+#line h2{color:#fff}
+#line .lab{color:#e0b54a}
+#line q{display:block;font:700 clamp(24px,2.8vw,30px)/1.15 "Barlow Condensed",sans-serif;quotes:none;margin-top:6px}
+</style>
+<section id="line" class="band"><div class="wrap sec">
+<div class="lab"><span>The line</span><span>Where would support end?</span></div>
+<h2>Everyone has a line. Nobody could say where it is.</h2>
+<div class="cols3" style="margin-top:20px">
+<div><p class="lab">Fan A</p><q>A conviction, or “something extremely terrible.”</q></div>
+<div><p class="lab">Fan B</p><q>Repeated mistakes. One mistake, learned from, is “a different story.”</q></div>
+<div><p class="lab">Fan C</p><q>“I don't know if there's one specific line I could give you.”</q></div>
+</div>
+</div></section>
+
+<style>
+.fbar{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin:8px 0 22px;font-weight:600;font-size:15px}
+.fl{background:none;border:0;border-bottom:3px solid transparent;padding:10px 2px;min-height:44px;font:inherit}
+.fl[aria-pressed=true]{border-bottom-color:var(--gold);color:var(--green)}
+.fbar select,.fbar input{font:16px "Libre Franklin",sans-serif;min-height:44px;border:0;border-bottom:2px solid var(--ink);border-radius:0;padding:6px 2px;background:transparent;color:var(--ink)}
+.fbar input{flex:1 1 200px}
+.clips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:26px 22px;padding-top:6px}
+.clip{position:relative;background:var(--zone);padding:20px 18px 14px;border:1px solid var(--hair);box-shadow:2px 3px 0 var(--hair);transform:rotate(var(--r))}
+.clip::before{content:"";position:absolute;top:-9px;left:50%;width:64px;height:18px;margin-left:-32px;background:rgba(224,181,74,.6);transform:rotate(-3deg)}
+.clip p{margin:0 0 10px;font-size:16px;line-height:1.5}
+.clip footer{border-top:1px solid var(--hair);padding-top:6px}
+</style>
+<section id="clips" class="band"><div class="wrap sec">
+<div class="lab"><span>Clippings</span><span id="qn"></span></div>
+<h2>In their own words</h2>
+<p style="max-width:66ch">Lightly cleaned excerpts from the three transcripts.</p>
+<div class="fbar"><span id="fchips" role="group" aria-label="Filter by fan" style="display:flex;gap:14px;flex-wrap:wrap"></span>
+<select id="tsel" aria-label="Filter by theme"></select>
+<input id="qsearch" type="search" placeholder="Search, e.g. jersey" aria-label="Search quotes"></div>
+<div class="clips" id="qs"></div>
+</div></section>
+
+<style>
+#poll{background:var(--zone)}
+.ballot{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:start}
+.qq{border-top:1px solid var(--hair);padding:14px 0}
+.qq:first-child{border-top:2px solid var(--rule)}
+.qq h3{font:600 18px/1.4 "Libre Franklin",sans-serif;margin-bottom:8px}
+.op{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:none;border:0;padding:8px 0;min-height:44px;font-size:16px;line-height:1.35}
+.op::before{content:"";flex:none;width:20px;height:20px;border:2px solid var(--ink)}
+.op[aria-pressed=true]::before{background:var(--green);border-color:var(--green);box-shadow:inset 0 0 0 3px var(--zone)}
+.op[aria-pressed=true]{font-weight:600;color:var(--green)}
+.res{position:sticky;top:64px;border:2px solid var(--rule);border-top:6px solid var(--gold);padding:20px;background:var(--bg)}
+.res h3{font-size:40px;font-weight:800;color:var(--green)}
+.tally div{display:grid;grid-template-columns:120px minmax(0,1fr) 20px;gap:8px;align-items:center;font-weight:600;font-size:14px;margin-bottom:6px}
+.tally i{height:12px;border:1px solid var(--ink);display:block}
+.tally i b{display:block;height:100%;background:var(--green);transition:width .4s}
+.reset{background:none;border:2px solid var(--ink);padding:8px 14px;min-height:44px;font-weight:600;font-size:15px;margin-top:8px}
+@media(max-width:860px){.ballot{grid-template-columns:minmax(0,1fr)}.res{position:static}}
+</style>
+<section id="poll" class="band"><div class="wrap sec">
+<div class="lab"><span>Reader poll</span><span>Just for fun, not part of the study's data</span></div>
+<h2>Which fan are you?</h2>
+<div class="ballot"><div id="qz"></div><aside class="res" id="res" aria-live="polite"></aside></div>
+</div></section>
+
+<style>.ed h3{font-size:28px;font-weight:800}.ed p{font-size:16px}</style>
+<section id="unsaid" class="band"><div class="wrap sec">
+<div class="lab"><span>Editor's note</span><span>Rowe 1997 · Davis &amp; Harris 1998 · Fink et al. 2009</span></div>
+<h2>What nobody brought up</h2>
+<div class="cols3 ed" style="margin-top:18px">
+<div><h3>The women</h3><p>None of the three fans mentioned the women who made the allegations. Rowe (1997) found the same silence in media coverage: reporting on Mike Tyson's case drifted toward talk of “sports groupies,” and the O.J. Simpson story became mostly about race rather than violence against women.</p></div>
+<div><h3>Race</h3><p>Race did not come up either. Davis and Harris (1998) argue sports media often stereotype Black male athletes as dangerous or deviant. Our guide didn't ask about race, so this study can't test it.</p></div>
+<div><h3>Media and loyalty</h3><p>Social media delivered the allegations; retirement highlight reels helped restore the hero. And Fan C admitted he'd root for a rival he can't stand if that player “came to the Steelers,” fitting Fink et al.'s (2009) social identity explanation.</p></div>
+</div>
+</div></section>
+
+<style>
+#methods{background:var(--zone)}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:10px 0 28px}
+.nums div{border-left:1px solid var(--hair);padding:0 16px}.nums div:first-child{border-left:0;padding-left:0}
+.nums b{display:block;font:800 clamp(52px,7vw,90px)/1 "Barlow Condensed",sans-serif;color:var(--green)}
+.meth h3{font-weight:800}.meth ul{margin:0;padding-left:18px}.meth li{margin-bottom:6px}
+@media(max-width:700px){.nums{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 0}.nums div:nth-child(3){border-left:0;padding-left:0}}
+</style>
+<section id="methods" class="band"><div class="wrap sec">
+<div class="lab"><span>By the numbers</span><span>Methods &amp; limitations</span></div>
+<div class="nums">
+<div><b>3</b><span class="cap">fans, semi-structured interviews</span></div>
+<div><b>~10</b><span class="cap">minutes each, Nov 2026</span></div>
+<div><b>3,900</b><span class="cap">words of transcript, about</span></div>
+<div><b>8</b><span class="cap">themes from thematic analysis</span></div>
+</div>
+<div class="cols3 meth">
+<div><h3>Method</h3><p>A convenience sample of three fans answered about a dozen open-ended questions, with follow-ups. Recordings were transcribed with speech-to-text and corrected, then labeled and grouped into themes after Braun and Clarke (2006) and McCarthy (2022).</p></div>
+<div><h3>Limitations</h3><ul><li>Three participants can't be generalized.</li><li>All participants and athletes were men; two athletes played in the NFL.</li><li>Interviews were short and wording varied.</li><li>Answers may lean socially acceptable.</li></ul></div>
+<div><h3>Next season</h3><ul><li>Interview women fans and fans of women athletes.</li><li>Find fans who walked away, to locate the line ours couldn't define.</li><li>Study online comments after events like the Diggs verdict.</li><li>Ask whether fans judge athletes differently by race.</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mem{display:flex;gap:14px;align-items:center;border-top:2px solid var(--rule);padding-top:14px}
+.mem span{width:64px;height:64px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font:800 28px "Barlow Condensed",sans-serif;flex:none}
+.mem b{font:800 30px/1 "Barlow Condensed",sans-serif;display:block}
+@media(max-width:700px){.team{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="team" class="band"><div class="wrap sec">
+<div class="lab"><span>The team</span><span>KINE 3324 · Professor Dupont</span></div>
+<div class="team">
+<div class="mem"><span>AE</span><div><b>Alonzo Edwards</b><span class="cap">Researcher</span></div></div>
+<div class="mem"><span>H</span><div><b>Hayden</b><span class="cap">Researcher</span></div></div>
+<div class="mem"><span>E</span><div><b>Eli</b><span class="cap">Researcher</span></div></div>
+</div>
+</div></section>
+
+<style>
+#refs ol{columns:2 320px;column-gap:36px;column-rule:1px solid var(--hair);padding-left:20px;font-size:14px;color:var(--mute);margin:0}
+#refs li{margin-bottom:8px;break-inside:avoid}
+.foot{background:var(--deep);color:#cfe0d6;font-size:14px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+</style>
+<section id="refs" class="band"><div class="wrap sec">
+<div class="lab"><span>References</span><span>Full citations in the paper</span></div>
+<ol>
+<li>Bhattacharjee, Berman &amp; Reed. 2013. “Tip of the Hat, Wag of the Finger.” Journal of Consumer Research 39(6):1167–84.</li>
+<li>Braun &amp; Clarke. 2006. “Using Thematic Analysis in Psychology.” Qualitative Research in Psychology 3(2):77–101.</li>
+<li>Bryant &amp; Holt. 2006. “A Historical Overview of Sports and Media in the United States.” Handbook of Sports and Media.</li>
+<li>Davis &amp; Harris. 1998. “Race and Ethnicity in US Sports Media.” MediaSport.</li>
+<li>ESPN. 2020. “Kobe Bryant's Colorado Prosecutor Recalls the Case That Linked Them.”</li>
+<li>ESPN. 2026. “Jury Finds Stefon Diggs Not Guilty of Assault, Strangulation.” May 5.</li>
+<li>Fink, Parker, Brett &amp; Higgins. 2009. “Off-Field Behavior of Athletes and Team Identification.” Journal of Sport Management 23(2):142–55.</li>
+<li>Horton &amp; Wohl. 1956. “Mass Communication and Para-Social Interaction.” Psychiatry 19(3):215–29.</li>
+<li>Lee, Kwak &amp; Braunstein-Minkove. 2016. “Coping with Athlete Endorsers' Immoral Behavior.” Journal of Sport Management 30(2):176–91.</li>
+<li>McCarthy. 2022. “‘Who Unlocked the Kitchen?’” International Review for the Sociology of Sport 57(3):362–80.</li>
+<li>NFL.com. 2010. “Goodell Suspends Roethlisberger for Six Games, Orders Evaluation.” April 21.</li>
+<li>Rowe. 1997. “Apollo Undone: The Sports Scandal.” Media Scandals, 203–21.</li>
+<li>Toffoletti &amp; Thorpe. 2018. “Female Athletes' Self-Representation on Social Media.” Feminism &amp; Psychology 28(1):11–31.</li>
+</ol>
+</div></section>
+</main>
+<footer class="band foot"><div class="wrap"><span>The Fan Study · Alonzo Edwards, Hayden and Eli · KINE 3324 · Cal Poly San Luis Obispo</span><span>Participants are anonymized. Not a verdict on anyone's favorite athlete.</span></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const fans={
+A:{athlete:'Stefon Diggs',pos:'NFL wide receiver',root:'Team: a Patriots fan',mem:'The walk-off sideline touchdown in the 2018 NFC divisional round, with the Vikings',learn:'Social media, "the same way that probably most people did"',strat:'Decoupling, plus noting there was no conviction',line:'A conviction, or "something extremely terrible"',fact:'Charged with strangulation and assault in 2025; a jury found him not guilty in 2026 (ESPN 2026).',tilt:-17,cap:'Fan A keeps the scale firmly tipped: under the helmet, Diggs is "more of a character."',pq:'When he puts on the jersey and the pads and the helmet, it\'s like, hey, this is just the guy running around.'},
+B:{athlete:'Kobe Bryant',pos:'NBA guard',root:'City: growing up in LA',mem:'His 60-point final game against the Utah Jazz in 2016',learn:'Social media around 2016, after years as a fan',strat:'Decoupling, while judging "if it\'s really that bad"',line:'Repeated mistakes without learning from them',fact:'Charged with felony sexual assault in 2003; the charge was dropped when his accuser declined to testify (ESPN 2020).',tilt:-14,cap:'Fan B weighs the evidence case by case, but childhood memories keep Kobe his favorite.',pq:'I can like him on the court, but I can also disagree with him off the court.'},
+C:{athlete:'Ben Roethlisberger',pos:'NFL quarterback',root:'Family: Sundays with his dad',mem:'Watching with his dad, more than any single game',learn:'Social media in high school, after years as a fan',strat:'Decoupling "to some extent," while doubting it works',line:'"I don\'t know if there\'s one specific line"',fact:'Faced two sexual assault allegations and was never charged; the NFL suspended him in 2010 (NFL.com 2010).',tilt:-7,cap:'Fan C\'s scale sits closest to level: cheering, he says, is "still supporting them in some way."',pq:'Me liking him doesn\'t change the seriousness of the allegations.'}
+};
+const allCap='Figure 1. All three still call the accused athlete their favorite. Choose a fan to see how far his scale tips.';
+
+const themes=[
+['sep','Separating performance from person','ABC','"I really do my best to separate that." (A)'],
+['root','Attachment rooted in team, city or family','ABC','"My dad\'s a huge Steelers fan." (C)'],
+['social','Learned of controversy through social media','ABC','"I learned about them through social media." (A)'],
+['line','A limit exists, but it is undefined','ABC','"I don\'t know if there\'s one specific line." (C)'],
+['media','Knowing the athlete only through media','AB','"I only know him through what\'s public." (B)'],
+['before','Admiration formed before learning of controversy','BC','"If that was the first thing I ever heard about him…" (C)'],
+['proven','Weighing whether the allegation is proven','AB','"if it\'s really that bad" (B)'],
+['question','Questioning whether separation is possible','C','"you\'re still supporting them in some way" (C)']
+];
+const tname=Object.fromEntries(themes.map(t=>[t[0],t[1]]));tname.reflect='Seeing their own bias';
+
+const quotes=[
+['A','sep','I really do my best to separate that, because I think that\'s what we have to do.'],
+['A','media','I\'ve never met Stefon Diggs. I probably never will. So I really know him as a football player.'],
+['A','media','When he puts on the jersey and the pads and the helmet, it\'s like, hey, this is just the guy running around and being a great wide receiver.'],
+['A','social','I learned about them through social media, the same way that probably most people did.'],
+['A','root','When you admire athletes, you start to admire them as people, right? You see their faces, you hear what they say, you see how they act.'],
+['A','proven','He\'s obviously got allegations for treating women poorly, but it\'s not like he\'s been convicted of crimes or anything like that.'],
+['A','line','It\'s a tough line, though. At one point you can separate the athlete from their behavior, but it does get to a point with certain athletes and certain behaviors.'],
+['A','sep','Your support for them as an athlete doesn\'t correspond to your support for them as a person.'],
+['A','reflect','As a kid, you often see athletes as people you could be friends with. As you get older, you realize the whole point of sports is to be entertainment.'],
+['B','root','As I live in LA, the Lakers would always be on TV and I always saw Kobe Bryant play, and I just fell in love with him.'],
+['B','media','My view of him as a person is hard to sum up because I only know him through what\'s public.'],
+['B','proven','I just try to understand what happened and if it\'s really that bad.'],
+['B','sep','I can like him on the court, but I can also disagree with him off the court.'],
+['B','before','I liked him a lot as a player and then I found out about his allegations later on, towards the end of his career, through social media.'],
+['B','line','If they just made one mistake and learned from it and became a better person, then that\'s a different story.'],
+['B','root','Some of my favorite memories of watching basketball involved Kobe. That connection helps explain why he\'s still my favorite player.'],
+['B','reflect','It could really affect how I view a person I look up to versus just being a star athlete that I like watching.'],
+['C','root','My dad\'s a huge Steelers fan, so I didn\'t really have much of a choice growing up.'],
+['C','proven','You\'ll hear something bad about a player and immediately start looking for reasons why it might not be true, just because you like the guy.'],
+['C','before','If that was the first thing I ever heard about him, I doubt I\'d feel the same way about him now.'],
+['C','question','When you\'re cheering for somebody, wearing their jersey, or buying their merchandise, you\'re still supporting them in some way.'],
+['C','question','Me liking him doesn\'t change the seriousness of the allegations.'],
+['C','line','I don\'t know if there\'s one specific line I could give you, but obviously there are things that are more important than football.'],
+['C','social','On social media, it\'s almost impossible to avoid them.'],
+['C','media','When somebody retires, people tend to focus on their accomplishments. If all you\'re seeing is their greatest plays, it\'s easier to forget about everything else.'],
+['C','root','There are guys on other teams that I can\'t stand, but if they came to the Steelers, I\'d probably start rooting for them.'],
+['C','reflect','If I\'m criticizing a player on another team, I try to think about whether I\'d react the same way if he played for the Steelers. Sometimes I probably wouldn\'t.'],
+['C','question','I don\'t think being a fan means I have to defend him every time somebody criticizes him.']
+];
+
+const quiz=[
+['Your favorite player is accused of something serious. First reaction?',[['Wait for the facts. Was he actually convicted?','R'],['What he does on the field is a separate thing.','D'],['Wearing his jersey suddenly feels weird.','Q']]],
+['A rival team\'s star faces the same accusation. You…',[['Would probably be harsher on him, honestly.','R'],['Judge his play on its own, same as my guy.','D'],['Notice I\'m holding him to a different standard.','Q']]],
+['Buying his jersey is…',[['Just being a fan of the team.','D'],['Fine, as long as nothing\'s been proven.','R'],['Still a form of support, like it or not.','Q']]],
+['Where\'s your line?',[['A conviction.','R'],['Something truly unforgivable. I\'d know it when I see it.','D'],['I\'m not sure there\'s a clean line.','Q']]],
+['He retires and the highlight reel drops. It…',[['Is what I\'ll remember him for.','D'],['Shows the critics were overblown.','R'],['Leaves something important out.','Q']]]
+];
+const types={
+D:['The Decoupler','You keep the player and the person in separate boxes. Every fan in the study did this, like Fan A, who sees his favorite as "a character" under the helmet.'],
+R:['The Defense Attorney','You want the evidence before anything changes. That is close to moral rationalization, the move Fans A and B made when asking whether allegations were proven.'],
+Q:['The Skeptic','You doubt the split is clean: cheering, jerseys and merch are still support. You sound most like Fan C, who catches his own bias.']
+};
+
+const S={fan:'all',chip:'all',theme:'',search:'',ans:{}};
+
+function scale(){
+  const f=fans[S.fan],a=f?f.tilt:-13,r=a*Math.PI/180;
+  $('beam').style.transform='rotate('+a+'deg)';
+  $('lp').style.transform='translate('+(200-140*Math.cos(r))+'px,'+(70-140*Math.sin(r))+'px)';
+  $('rp').style.transform='translate('+(200+140*Math.cos(r))+'px,'+(70+140*Math.sin(r))+'px)';
+  $('cap').textContent=f?'Figure 1. '+f.cap:allCap;
+  document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===S.fan));
+}
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{S.fan=b.dataset.f;scale()}));
+
+const jersey=l=>'<svg viewBox="0 0 60 60" aria-hidden="true"><path d="M18 6 L25 9 H35 L42 6 L56 18 L48 26 L46 22 V56 H14 V22 L12 26 L4 18Z" fill="var(--green)"/><path d="M25 9 Q30 16 35 9" fill="none" stroke="var(--gold)" stroke-width="2.5"/><text x="30" y="47" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="26" fill="#fff">'+l+'</text></svg>';
+$('profs').innerHTML=Object.entries(fans).map(([k,f])=>'<article class="prof"><div class="hd">'+jersey(k)+'<div><p class="lab" style="margin:0">Fan '+k+'\'s favorite</p><h3>'+esc(f.athlete)+'</h3><span class="cap">'+esc(f.pos)+'</span></div></div><p class="pq">'+esc(f.pq)+'</p><table class="stat"><tr><th>Roots</th><td>'+esc(f.root)+'</td></tr><tr><th>Top memory</th><td>'+esc(f.mem)+'</td></tr><tr><th>Heard via</th><td>'+esc(f.learn)+'</td></tr><tr><th>Squares it by</th><td>'+esc(f.strat)+'</td></tr><tr><th>His line</th><td>'+esc(f.line)+'</td></tr></table><p class="case"><b>The case.</b> '+esc(f.fact)+'</p></article>').join('');
+
+$('rows').innerHTML=themes.map(t=>'<tr class="'+(t[2].length===3?'full':'')+'"><td>'+esc(t[1])+'<small>'+esc(t[3])+'</small></td>'+['A','B','C'].map(x=>'<td class="c" aria-label="'+(t[2].includes(x)?'yes':'no')+'">'+(t[2].includes(x)?'●':'–')+'</td>').join('')+'<td class="t">'+t[2].length+'/3</td></tr>').join('');
+
+$('fchips').innerHTML=['all','A','B','C'].map(x=>'<button class="fl" data-c="'+x+'">'+(x==='all'?'All fans':'Fan '+x)+'</button>').join('');
+$('tsel').innerHTML='<option value="">All themes</option>'+Object.entries(tname).map(([k,v])=>'<option value="'+k+'">'+esc(v)+'</option>').join('');
+const rot=[-1.2,.8,-.4,1.1,-.9,.5];
+function qlist(){
+  document.querySelectorAll('.fl').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===S.chip));
+  const s=S.search.toLowerCase().trim();
+  const l=quotes.filter(q=>(S.chip==='all'||q[0]===S.chip)&&(!S.theme||q[1]===S.theme)&&(!s||q[2].toLowerCase().includes(s)));
+  $('qn').textContent=l.length+' of '+quotes.length+' clippings';
+  $('qs').innerHTML=l.length?l.map((q,i)=>'<article class="clip" style="--r:'+rot[i%6]+'deg"><p>“'+esc(q[2])+'”</p><footer class="cap"><b style="color:var(--green)">Fan '+q[0]+'</b> · '+esc(tname[q[1]])+'</footer></article>').join(''):'<p>No clippings match. Try another word or clear a filter.</p>';
+}
+document.querySelectorAll('.fl').forEach(b=>b.addEventListener('click',()=>{S.chip=b.dataset.c;qlist()}));
+$('tsel').addEventListener('change',e=>{S.theme=e.target.value;qlist()});
+$('qsearch').addEventListener('input',e=>{S.search=e.target.value;qlist()});
+
+function qz(){
+  $('qz').innerHTML=quiz.map((q,i)=>'<div class="qq"><h3>'+(i+1)+'. '+esc(q[0])+'</h3>'+q[1].map((o,j)=>'<button class="op" data-i="'+i+'" data-j="'+j+'" aria-pressed="'+(S.ans[i]===j)+'">'+esc(o[0])+'</button>').join('')+'</div>').join('');
+  $('qz').querySelectorAll('.op').forEach(b=>b.addEventListener('click',()=>{S.ans[b.dataset.i]=+b.dataset.j;qz()}));
+  const n=Object.keys(S.ans).length,sc={D:0,R:0,Q:0};
+  Object.entries(S.ans).forEach(([i,j])=>sc[quiz[i][1][j][1]]++);
+  const top=Object.keys(sc).sort((a,b)=>sc[b]-sc[a])[0];
+  const tally='<div class="tally">'+Object.keys(types).map(k=>'<div><span>'+types[k][0].replace('The ','')+'</span><i><b style="width:'+(sc[k]/5*100)+'%"></b></i><span>'+sc[k]+'</span></div>').join('')+'</div>';
+  $('res').innerHTML=n<5?'<p class="lab">Your result</p><h3>'+n+' of 5 marked</h3><p>Fill in all five boxes to see which fan you sound like.</p>'+tally:'<p class="lab">Your result</p><h3>'+types[top][0]+'</h3><p>'+esc(types[top][1])+'</p>'+tally+'<button class="reset" id="rs">Clear ballot</button>';
+  if($('rs'))$('rs').addEventListener('click',()=>{S.ans={};qz()});
+}
+
+scale();qlist();qz();
+}
+</script>
+</body>
+</html>
