@@ -1,0 +1,22 @@
+name: Deploy to Azure Storage
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Upload site to Azure Storage ($web)
+        run: |
+          az storage blob upload \
+            --container-name '$web' \
+            --file index.html \
+            --name index.html \
+            --content-type "text/html; charset=utf-8" \
+            --overwrite \
+            --connection-string "${{ secrets.AZURE_STORAGE_CONNECTION_STRING }}"
